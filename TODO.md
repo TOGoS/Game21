@@ -1,3 +1,25 @@
+## Bug: Die at spawn point and you are stuck (in your old skeleton) when you respawn
+reported: 2026-11-15
+
+## Bug: sometimes fails to drop keys when you die
+reported: 2026-11-15
+
+## Bug: sometimes there are gaps in ladders
+reported: 2026-11-15
+
+- sometimes second tile from top
+- sometimes in otherwise-continuous ladders
+- often in starting area?   That would explain it.
+
+## Possible unintentional blandness: floor level of adjacent rooms
+reported: 2026-11-15
+
+CoPilot made a fix for 'sometimes you can't walk between rooms', commit e3121d4416b0d19a7c420671c0f4f7c8384a6c19.
+
+I wonder if this solution leads to very boring 'cave' room floors and if
+there might be another way to fix it that would allow for
+more slopey/steppey transitions.
+
 ## Demos
 
 * Simple maze world with discrete (though possibly in small unit, like 1/8m) movement
