@@ -1,3 +1,7 @@
+## TODO: Convert this file to TOGProjectOrg-flavored Org so TOGETL can slurp it
+
+And maybe move it outside Game21's repo.
+
 ## Bug: Die at spawn point and you are stuck (in your old skeleton) when you respawn
 reported: 2026-11-15
 
@@ -11,7 +15,7 @@ reported: 2026-11-15
 - sometimes in otherwise-continuous ladders
 - often in starting area?   That would explain it.
 
-## Possible unintentional blandness: floor level of adjacent rooms
+## Possible unintentional blandness: floor level of adjacent rooms (M4909T-284)
 reported: 2026-11-15
 
 CoPilot made a fix for 'sometimes you can't walk between rooms', commit e3121d4416b0d19a7c420671c0f4f7c8384a6c19.
